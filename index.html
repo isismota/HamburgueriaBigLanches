@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hamburgueria - Checkout mínimo</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Checkout mínimo</h1>
+    <p class="hint">Preencha os campos e siga para pagamento. (Ex.: telefone com DDD: <code>11 91234-5678</code>)</p>
+
+    <form id="checkoutForm" novalidate>
+      <div class="field">
+        <label for="nome">Nome</label>
+        <input id="nome" name="nome" type="text" placeholder="Seu nome completo" required />
+        <small class="error" id="erro-nome"></small>
+      </div>
+
+      <div class="field">
+        <label for="telefone">Telefone (com DDD)</label>
+        <input id="telefone" name="telefone" type="tel" inputmode="numeric" placeholder="11 91234-5678" required />
+        <!-- COMMIT 2 (mensagem de erro clara): o elemento <small> abaixo exibe erros específicos sob o campo -->
+        <small class="error" id="erro-telefone"></small>
+      </div>
+
+      <div class="field">
+        <label for="endereco">Endereço</label>
+        <input id="endereco" name="endereco" type="text" placeholder="Rua Exemplo, 123 - Bairro" required />
+        <small class="error" id="erro-endereco"></small>
+      </div>
+
+      <button type="submit" class="btn">Ir para pagamento</button>
+    </form>
+
+    <section id="pagamento" class="pagamento hidden">
+      <h2>Pagamento (simulado)</h2>
+      <p>QR PIX (simulado) gerado para o total do carrinho.</p>
+      <div class="qr-simulado" aria-label="QR Code simulado"></div>
+      <p class="ok">Pagamento aprovado • Nº do pedido: <span id="pedidoId">#12345</span></p>
+    </section>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

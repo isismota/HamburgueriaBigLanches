@@ -1,0 +1,16 @@
+*{box-sizing:border-box}html,body{margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial,'Noto Sans',sans-serif;background:#acbfec;color:#e2e8f0}
+.container{max-width:680px;margin:40px auto;padding:24px;background:#445e91;border:1px solid #43597c;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+h1{margin-top:0;font-size:28px}
+h2{font-size:22px}
+.field{margin-bottom:16px}
+label{display:block;margin:0 0 6px 2px;font-weight:600}
+input{width:100%;padding:12px 14px;border-radius:12px;border:1px solid #334155;background:#0a0f1c;color:#e2e8f0;outline:none}
+input:focus{border-color:#60a5fa;box-shadow:0 0 0 3px rgba(96,165,250,.2)}
+.error{display:block;margin-top:6px;color:#fca5a5;font-size:13px;min-height:1.2em}
+.hint{color:#94a3b8;font-size:14px}
+.btn{padding:12px 16px;border:none;border-radius:12px;background:#22c55e;color:#0b1220;font-weight:700;cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+.pagamento{margin-top:24px;padding:16px;border:1px dashed #334155;border-radius:12px}
+.qr-simulado{width:168px;height:168px;background:linear-gradient(135deg,#1f2937 25%,transparent 25%),linear-gradient(-135deg,#1f2937 25%,transparent 25%),linear-gradient(135deg,transparent 75%,#1f2937 75%),linear-gradient(-135deg,transparent 75%,#1f2937 75%);background-size:24px 24px;background-position:0 0,12px 0,12px -12px,0px 12px;border-radius:8px;margin:8px 0}
+.ok{color:#86efac}
+.hidden{display:none}
